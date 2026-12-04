@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLOM privacy and support · Нууцлал ба тусламж</title>
+<style>
+/* VOICE: a plain, friendly, formal notice; every promise stated once, conclusion first.
+   IDEA: the game's own win panel: a white rounded card resting on the warm floor colour.
+   PICTURE: the GLOM character from the app icon, the blob with two eyes, as the mark.
+   COLOUR and TYPE: floor #eeeae3, white card, ink #2d2e33, coral #f2674a; Nunito Sans, the game's
+   font, where it is installed, else the system's UI font (Avenir Next has no Mongolian Ө or Ү).
+   LAYOUT: one centred column, the same notice in English and then in Mongolian, linked to each other. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#eeeae3,#1c1d21);--card:light-dark(#ffffff,#26272c);--ink:light-dark(#2d2e33,#ecebe7);
+  --dim:light-dark(#6f6a62,#a9a59d);--coral:#f2674a;--rule:light-dark(#e4dfd6,#34353b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:clip;
+  font:17px/1.6 "Nunito Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:clamp(20px,5vw,56px) max(4vw,14px)}
+.card{background:var(--card);border-radius:22px;padding:clamp(22px,5vw,44px);
+  box-shadow:0 6px 0 var(--rule)}
+.card+.card{margin-top:32px}
+.lang{margin:-6px 0 14px;text-align:right;font-size:15px}
+header{display:flex;gap:20px;align-items:center;margin-bottom:28px}
+header svg{flex:none;width:76px;height:76px}
+h1{font-size:clamp(30px,6vw,42px);line-height:1.05;margin:0 0 8px;text-wrap:balance;font-weight:700}
+.sub{margin:0;color:var(--dim);font-size:16px}
+h2{font-size:20px;line-height:1.3;margin:30px 0 6px;font-weight:700}
+h2::before{content:"";display:inline-block;width:.62em;height:.62em;border-radius:.16em;
+  background:var(--coral);margin-right:.5em;vertical-align:.02em}
+p,ul{margin:0 0 10px}
+ul{padding-left:1.2em}
+li{margin-bottom:4px}
+hr{border:0;border-top:2px solid var(--rule);margin:34px 0 4px}
+a{color:var(--coral);text-underline-offset:3px}
+footer{color:var(--dim);font-size:14px;text-align:center;margin-top:22px}
+@media(max-width:480px){header{flex-direction:column;align-items:flex-start;gap:14px}header svg{width:60px;height:60px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="glom" viewBox="12 26 98 76">
+    <path d="M22 30 h56 a8 8 0 0 1 8 8 v20 h12 a8 8 0 0 1 8 8 v24 a8 8 0 0 1 -8 8 h-40 a8 8 0 0 1 -8 -8 v-20 h-28 a8 8 0 0 1 -8 -8 v-24 a8 8 0 0 1 8 -8 z" fill="#f2674a"/>
+    <circle cx="34" cy="50" r="7" fill="#fff"/><circle cx="54" cy="50" r="7" fill="#fff"/>
+    <circle cx="36" cy="51" r="3.5" fill="#2d2e33"/><circle cx="56" cy="51" r="3.5" fill="#2d2e33"/>
+  </symbol>
+</svg>
+<main>
+  <article class="card" id="en">
+    <p class="lang"><a href="#mn" lang="mn" hreflang="mn">Монгол хэлээр</a></p>
+    <header>
+      <svg role="img" aria-label="The GLOM character"><use href="#glom"/></svg>
+      <div>
+        <h1>GLOM collects no data</h1>
+        <p class="sub">Privacy policy and support for GLOM, the puzzle game for iPhone and iPad. Last updated December 5, 2026.</p>
+      </div>
+    </header>
+
+    <p>GLOM does not collect, store, share or sell any personal information, and it has nothing to track.</p>
+
+    <h2>Your progress stays on your device</h2>
+    <p>GLOM saves which levels you have solved, your best move counts and your settings (language, sound,
+    music and vibration) in small files in the app's own storage on your iPhone or iPad. They never leave
+    your device, and deleting the app deletes them.</p>
+
+    <h2>No accounts, ads, analytics or purchases</h2>
+    <p>There is nothing to sign up for, no advertising, no analytics or crash-reporting service, and no in-app
+    purchases. The game never connects to the internet.</p>
+
+    <h2>No permissions</h2>
+    <p>GLOM does not use your camera, microphone, photos, contacts or location, and never asks for them.</p>
+
+    <h2>Children</h2>
+    <p>Because GLOM collects no information from anyone, it collects none from children.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy ever changes, the new version will appear on this page with a new date.</p>
+
+    <hr>
+
+    <h2>How to play</h2>
+    <ul>
+      <li>Swipe anywhere to move. Every loose block you touch sticks to you.</li>
+      <li>Fill the outline exactly to solve a level: no cell missing, none sticking out.</li>
+      <li>Undo takes back a move (hold it to rewind), and Restart starts the level over.</li>
+      <li>Solve a level in its par, the fewest moves possible, to earn a star.</li>
+      <li>Switch between English and Mongolian, and turn sound, music and vibration on or off, in Settings
+      at the top right of the title screen.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Questions, problems or ideas: write to <a href="mailto:ochkofficial@gmail.com">ochkofficial@gmail.com</a>.</p>
+  </article>
+
+  <article class="card" id="mn" lang="mn">
+    <p class="lang"><a href="#en" lang="en" hreflang="en">In English</a></p>
+    <header>
+      <svg role="img" aria-label="GLOM-ын дүр"><use href="#glom"/></svg>
+      <div>
+        <h1>GLOM ямар ч мэдээлэл цуглуулдаггүй</h1>
+        <p class="sub">iPhone, iPad-д зориулсан GLOM логик тоглоомын нууцлалын бодлого ба тусламж. Сүүлд шинэчилсэн: 2026 оны 12-р сарын 5.</p>
+      </div>
+    </header>
+
+    <p>GLOM ямар ч хувийн мэдээллийг цуглуулдаггүй, хадгалдаггүй, бусдад дамжуулдаггүй, худалддаггүй бөгөөд
+    хянах зүйл ч байхгүй.</p>
+
+    <h2>Таны явц таны төхөөрөмж дээр л үлдэнэ</h2>
+    <p>GLOM таны шийдсэн түвшнүүд, хамгийн цөөн нүүдэл болон тохиргоог (хэл, дуу чимээ, хөгжим, чичиргээ)
+    таны iPhone эсвэл iPad дээрх аппын өөрийн санд жижиг файлуудад хадгална. Тэдгээр нь таны төхөөрөмжөөс
+    хэзээ ч гарахгүй бөгөөд аппыг устгахад хамт устна.</p>
+
+    <h2>Бүртгэл, зар сурталчилгаа, аналитик, худалдан авалт байхгүй</h2>
+    <p>Бүртгүүлэх шаардлагагүй. Зар сурталчилгаа, аналитик эсвэл алдааны мэдээ цуглуулах үйлчилгээ, апп доторх
+    худалдан авалт байхгүй. Тоглоом интернэтэд хэзээ ч холбогддоггүй.</p>
+
+    <h2>Зөвшөөрөл хүсдэггүй</h2>
+    <p>GLOM таны камер, микрофон, зураг, харилцагчид, байршлыг ашигладаггүй бөгөөд тэдгээрт хандах зөвшөөрөл
+    хэзээ ч хүсдэггүй.</p>
+
+    <h2>Хүүхдүүд</h2>
+    <p>GLOM хэнээс ч мэдээлэл цуглуулдаггүй тул хүүхдээс ч цуглуулахгүй.</p>
+
+    <h2>Бодлогын өөрчлөлт</h2>
+    <p>Энэ бодлого өөрчлөгдвөл шинэ хувилбар нь шинэ огноотойгоор энэ хуудсанд гарна.</p>
+
+    <hr>
+
+    <h2>Хэрхэн тоглох вэ</h2>
+    <ul>
+      <li>Дэлгэцийн хаана ч шударч хөдөл. Хүрсэн сул блок бүр чамд наалдана.</li>
+      <li>Түвшинг шийдэхийн тулд дүрсийг яг таг дүүргэ: дутуу нүд ч, илүү гарсан нүд ч байж болохгүй.</li>
+      <li>Буцаах нь нэг нүүдлийг буцаана (дараад барьвал ар араас нь буцаана), Эхнээс нь түвшинг дахин эхлүүлнэ.</li>
+      <li>Түвшинг зорилтдоо, өөрөөр хэлбэл хамгийн цөөн боломжит нүүдлээр шийдвэл од авна.</li>
+      <li>Хэлийг англи, монгол хооронд сольж, дуу чимээ, хөгжим, чичиргээг асааж унтраахыг нүүр дэлгэцийн
+      баруун дээд буланд байгаа Тохиргооноос хийнэ.</li>
+    </ul>
+
+    <h2>Холбоо барих</h2>
+    <p>Асуулт, асуудал, санал байвал <a href="mailto:ochkofficial@gmail.com">ochkofficial@gmail.com</a> хаяг руу бичээрэй.</p>
+  </article>
+  <footer>GLOM for iPhone and iPad · iPhone, iPad-д зориулсан GLOM</footer>
+</main>
+</body>
+</html>
